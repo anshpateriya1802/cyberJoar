@@ -1,0 +1,37 @@
+[
+  {
+    "title": "CIA Headquarters",
+    "latitude": 38.9518,
+    "longitude": -77.1467,
+    "description": "Langley, Virginia intelligence operations center.",
+    "category": "government"
+  },
+  {
+    "title": "NORAD Command Center",
+    "latitude": 38.7441,
+    "longitude": -104.8436,
+    "description": "Cheyenne Mountain Complex aerospace defense.",
+    "category": "military"
+  },
+  {
+    "title": "MI6 Headquarters",
+    "latitude": 51.4872,
+    "longitude": -0.1245,
+    "description": "Secret Intelligence Service building in London.",
+    "category": "government"
+  },
+  {
+    "title": "Bletchley Park",
+    "latitude": 51.9969,
+    "longitude": -0.7410,
+    "description": "Historical site of WWII codebreakers.",
+    "category": "historical"
+  },
+  {
+    "title": "Area 51",
+    "latitude": 37.2343,
+    "longitude": -115.8066,
+    "description": "Highly classified United States Air Force facility.",
+    "category": "military"
+  }
+]
